@@ -2,39 +2,7 @@ import React from 'react'
 import { motion } from 'framer-motion'
 import FadeUp from '../Animations/FadeUp'
 import LettersPullUp from '../Animations/LettersPullUp'
-
-const FAQData = [
-  {
-    id: 1,
-    Question: 'How long does a typical project take?',
-    Answer: 'Kitchen or bedroom projects typically take 4-8 weeks. Full home designs may take 8-12 weeks depending on scope and customization.',
-  },
-  {
-    id: 2,
-    Question: 'Do you provide a warranty?',
-    Answer: 'Yes! We provide a comprehensive 10-year warranty on all modular woodwork and German hardware fittings.',
-  },
-  {
-    id: 3,
-    Question: 'What is your consultation fee?',
-    Answer: 'Initial consultation is completely free. We discuss your vision, space requirements, and provide a transparent itemized quotation.',
-  },
-  {
-    id: 4,
-    Question: 'Do you work within a specific budget?',
-    Answer: 'Absolutely. We offer tailored packages starting from ₹3.2 Lakhs for 1 BHK to luxury duplex transformations with zero hidden fees.',
-  },
-  {
-    id: 5,
-    Question: 'Are you available for post-handover support?',
-    Answer: 'Yes. Our 10-year warranty includes dedicated post-handover support for any hardware adjustments or routine maintenance.',
-  },
-  {
-    id: 6,
-    Question: 'How do I get started with Venetus?',
-    Answer: 'Connect with us via WhatsApp, phone, or by submitting the quote form above. We will arrange a free site consultation at your convenience.',
-  },
-]
+import { contactFaqs as FAQData } from '../../data/faqs'
 
 const gridVariants = {
   hidden: {},

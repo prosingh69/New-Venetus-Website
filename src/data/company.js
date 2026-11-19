@@ -1,0 +1,27 @@
+export const company = {
+  name: 'Venetus Interior',
+  city: 'Bangalore',
+  address: 'Bangalore, Karnataka, India',
+  studio: 'Studio visits are by appointment with a senior architect.',
+  phone: '+91 99165 65945',
+  phoneHref: 'tel:+919916565945',
+  whatsappHref: 'https://wa.me/919916565945',
+  email: 'support@venetusinterior.in',
+  hours: 'Mon-Sat, 9 AM - 6 PM',
+  emailResponse: "We'll respond within 24 hours",
+  startedYear: 2023,
+  mission: 'to bring affordable luxury interior design to Bangalore homes without compromising on quality or transparency',
+  stats: {
+    experienceYears: '12+',
+    projectsCompleted: '40+',
+    ongoingProjects: '5+',
+    onTimeDelivery: '99.9%',
+    warrantyYears: 10,
+  },
+  socials: [
+    { name: 'Instagram', url: 'https://www.instagram.com/venetus_interior/' },
+    { name: 'LinkedIn', url: 'https://www.linkedin.com/company/venetus-interior/' },
+    { name: 'YouTube', url: 'https://www.youtube.com/@VenetusInterior' },
+    { name: 'Facebook', url: 'https://www.facebook.com/profile.php?id=61595260975869' },
+  ],
+}

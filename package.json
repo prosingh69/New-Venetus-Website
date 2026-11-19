@@ -8,10 +8,12 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "pagespeed": "node scripts/check-pagespeed.js"
+    "pagespeed": "node scripts/check-pagespeed.js",
+    "test:chatbot": "node scripts/test-chatbot.js"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
+    "@react-three/fiber": "^9.8.2",
     "@tailwindcss/vite": "^4.2.2",
     "framer-motion": "^13.2.0",
     "lucide-react": "^1.11.0",
@@ -21,7 +23,8 @@
     "react-helmet-async": "^3.0.0",
     "react-hot-toast": "^2.6.0",
     "react-router-dom": "^7.13.2",
-    "tailwindcss": "^4.2.2"
+    "tailwindcss": "^4.2.2",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
