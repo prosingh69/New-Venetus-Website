@@ -33,6 +33,9 @@ const Avatar3D = ({ mood = 'idle', reducedMotion = false, framing = 'bust', paus
     <Canvas
       frameloop={paused ? 'never' : limited ? 'demand' : 'always'}
       dpr={[1, 1.75]}
+      // Measure the box with offsetWidth/Height, which ignore CSS transforms. Otherwise a canvas created while
+      // the floating buttons are still scaling in gets sized at 80% and sticks to the top of its box.
+      resize={{ offsetSize: true }}
       // An explicit rotation stops R3F from aiming the camera at the origin, so it looks straight ahead.
       camera={{ position: camera[framing], rotation: [0, 0, 0], fov: 30 }}
       gl={{ antialias: true, alpha: true, powerPreference: 'low-power' }}

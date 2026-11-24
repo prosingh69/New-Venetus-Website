@@ -50,7 +50,7 @@ const pick = (list) => list[Math.floor(Math.random() * list.length)]
 const prefersReducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
 
 const iconButtonClass =
-  'w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white hover:bg-brand-light flex items-center justify-center text-neutral-950 shadow-xl shadow-black/25 hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer'
+  'w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-primary hover:bg-primary-hover flex items-center justify-center text-white shadow-xl shadow-black/25 hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer'
 
 const ChatbotLauncher = () => {
   const [ready, setReady] = useState(false)
@@ -190,15 +190,21 @@ const ChatbotLauncher = () => {
 
   return (
     <>
-      {/* Stands to the left of the WhatsApp button, out of the call / WhatsApp column's flow */}
-      <div className="absolute right-full bottom-0 mr-2 sm:mr-3 flex items-end">
+      {/* Stands directly to the left of the WhatsApp button, aligned with its base */}
+      <div className="absolute right-full bottom-0 mr-1.5 sm:mr-2 flex items-end">
         {collapsed ? (
-          <button type="button" onClick={restore} aria-label="Show Veni, our design assistant" title="Ask Veni" className={iconButtonClass}>
+          <button
+            type="button"
+            onClick={restore}
+            aria-label="Show Veni, our design assistant"
+            title="Ask Veni"
+            className={`${iconButtonClass} shrink-0`}
+          >
             <MessageCircleMore className="w-6 h-6 sm:w-7 sm:h-7" />
           </button>
         ) : (
           <div
-            className={`relative w-[112px] h-[136px] sm:w-[140px] sm:h-[170px] transition-opacity duration-300 ${
+            className={`relative w-[119px] h-[137px] sm:w-[136px] sm:h-[156px] transition-opacity duration-300 ${
               open ? 'opacity-0 pointer-events-none' : ''
             }`}
           >

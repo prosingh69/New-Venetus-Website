@@ -80,7 +80,7 @@ const core = [
     id: 'experience',
     label: 'Experience & track record',
     questions: ['how experienced are you', 'how many years of experience', 'when did you start', 'when was the company founded', 'foundingdate', 'how many projects have you done', 'projectcount', 'track record', 'how old is your company'],
-    answer: `Our team brings ${company.stats.experienceYears} years of interior design experience. ${company.name} started in ${company.startedYear}, and since then we have:\n• Completed ${company.stats.projectsCompleted} projects\n• ${company.stats.ongoingProjects} projects ongoing right now\n• Maintained ${company.stats.onTimeDelivery} on-time delivery`,
+    answer: `Our team brings ${company.stats.experienceYears} years of working experience. ${company.name} started in ${company.startedYear}, and since then we have:\n• Completed ${company.stats.projectsCompleted} projects\n• ${company.stats.ongoingProjects} projects ongoing right now\n• Maintained ${company.stats.onTimeDelivery} on-time delivery`,
     links: [{ label: 'See our portfolio', to: '/portfolio' }],
     followUps: ['portfolio', 'reviews', 'why-choose'],
   },

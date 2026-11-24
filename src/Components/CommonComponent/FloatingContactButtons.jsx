@@ -13,11 +13,8 @@ const FloatingContactButtons = () => {
       animate={{ opacity: 1, scale: 1, y: 0 }}
       transition={{ duration: 0.6, delay: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
       aria-label="Floating Contact Options"
-      className="fixed bottom-7 right-7 sm:bottom-8 sm:right-9 z-50 flex flex-col gap-3.5 items-center"
+      className="fixed bottom-5 right-5 sm:bottom-8 sm:right-9 z-50 flex flex-col gap-3.5 items-center"
     >
-      {/* Website assistant (3D chatbot) */}
-      <ChatbotLauncher />
-
       {/* Direct Call Button (Primary Brand Color) */}
       <a
         href="tel:+919916565945"
@@ -28,25 +25,31 @@ const FloatingContactButtons = () => {
         <Phone className="w-5 h-5 sm:w-6 sm:h-6 fill-white transition-transform duration-300 group-hover:rotate-12" />
       </a>
 
-      {/* WhatsApp Button (Primary Brand Color) */}
-      <a
-        href="https://wa.me/919916565945"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-primary hover:bg-primary-hover flex items-center justify-center text-white shadow-xl shadow-black/25 hover:scale-110 active:scale-95 transition-all duration-300 group"
-        aria-label="Chat with us on WhatsApp"
-        title="Chat on WhatsApp"
-      >
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          width="26"
-          height="26"
-          viewBox="0 0 24 24"
-          className="fill-white transition-transform duration-300 group-hover:scale-110 sm:w-7 sm:h-7"
+      {/* WhatsApp Button + Website assistant (Chatbot) Row */}
+      <div className="relative flex items-center justify-center">
+        {/* Website assistant (3D chatbot / collapsed icon) */}
+        <ChatbotLauncher />
+
+        {/* WhatsApp Button (Primary Brand Color) */}
+        <a
+          href="https://wa.me/919916565945"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-primary hover:bg-primary-hover flex items-center justify-center text-white shadow-xl shadow-black/25 hover:scale-110 active:scale-95 transition-all duration-300 group"
+          aria-label="Chat with us on WhatsApp"
+          title="Chat on WhatsApp"
         >
-          <path d={WA_PATH} />
-        </svg>
-      </a>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="26"
+            height="26"
+            viewBox="0 0 24 24"
+            className="fill-white transition-transform duration-300 group-hover:scale-110 sm:w-7 sm:h-7"
+          >
+            <path d={WA_PATH} />
+          </svg>
+        </a>
+      </div>
     </motion.aside>
   );
 };
