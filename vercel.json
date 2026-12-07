@@ -1,4 +1,20 @@
 {
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/About", "destination": "/about", "permanent": true },
+    { "source": "/Services", "destination": "/services", "permanent": true },
+    { "source": "/Portfolio", "destination": "/portfolio", "permanent": true },
+    { "source": "/Videos", "destination": "/videos", "permanent": true },
+    { "source": "/video", "destination": "/videos", "permanent": true },
+    { "source": "/Video", "destination": "/videos", "permanent": true },
+    { "source": "/Process", "destination": "/process", "permanent": true },
+    { "source": "/Contact", "destination": "/contact", "permanent": true },
+    { "source": "/Testimonial", "destination": "/testimonial", "permanent": true },
+    { "source": "/Testinomial", "destination": "/testimonial", "permanent": true },
+    { "source": "/interior-designers-sarjapura", "destination": "/interior-designers-in-sarjapur", "permanent": true },
+    { "source": "/interior-designers-in-sarjapura", "destination": "/interior-designers-in-sarjapur", "permanent": true }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",

@@ -28,7 +28,7 @@ const ServiceCard = ({ Icon, Title, Para, Points, motionVariants }) => {
         ))}
       </ul>
       <NavLink
-        to="/Contact"
+        to="/contact"
         className='mt-auto flex justify-center items-center gap-2 border border-secondary/30 py-2.5 sm:py-3 rounded-lg hover:bg-primary hover:text-white transition-colors cursor-pointer font-medium text-primary text-xs sm:text-sm md:text-base'
       >
         <span>Learn More</span>
