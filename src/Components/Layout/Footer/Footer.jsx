@@ -37,15 +37,15 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const servicesLinks = [
-    { name: "Modular Kitchen", path: "/Services" },
-    { name: "Bedroom Design", path: "/Services" },
-    { name: "Living Room Design", path: "/Services" },
-    { name: "Wardrobe Design", path: "/Services" },
-    { name: "Bathroom Vanity Unit", path: "/Services" },
-    { name: "Landscape Design", path: "/Services" },
-    { name: "Commercial Interiors", path: "/Services" },
-    { name: "Home Theatre", path: "/Services" },
-    { name: "Home Renovation", path: "/Services" }
+    { name: "Modular Kitchen", path: "/services" },
+    { name: "Bedroom Design", path: "/services" },
+    { name: "Living Room Design", path: "/services" },
+    { name: "Wardrobe Design", path: "/services" },
+    { name: "Bathroom Vanity Unit", path: "/services" },
+    { name: "Landscape Design", path: "/services" },
+    { name: "Commercial Interiors", path: "/services" },
+    { name: "Home Theatre", path: "/services" },
+    { name: "Home Renovation", path: "/services" }
   ];
 
   const serviceAreaBacklinks = [
@@ -57,16 +57,23 @@ const Footer = () => {
     { name: "Interior Designers in Whitefield", path: "/interior-designers-in-whitefield" },
     { name: "Interior Designers in HSR Layout", path: "/interior-designers-in-hsr-layout" },
     { name: "Interior Designers in Bellandur", path: "/interior-designers-in-bellandur" },
-    { name: "Interior Designers in Indiranagar", path: "/interior-designers-in-indiranagar" }
+    { name: "Interior Designers in Indiranagar", path: "/interior-designers-in-indiranagar" },
+    { name: "Interior Designers in Koramangala", path: "/interior-designers-in-koramangala" },
+    { name: "Interior Designers in Sarjapur", path: "/interior-designers-in-sarjapur" },
+    { name: "Interior Designers in Electronic City", path: "/interior-designers-in-electronic-city" },
+    { name: "Interior Designers in JP Nagar", path: "/interior-designers-in-jp-nagar" },
+    { name: "Interior Designers in Yelahanka", path: "/interior-designers-in-yelahanka" }
   ];
 
   const quickLinks = [
     { name: "Home", path: "/" },
-    { name: "About Us", path: "/About" },
-    { name: "Projects", path: "/Portfolio" },
+    { name: "About Us", path: "/about" },
+    { name: "Projects", path: "/portfolio" },
+    { name: "Our Process", path: "/process" },
+    { name: "Video Tours", path: "/videos" },
     { name: "Client Reviews", path: "/testimonial" },
-    { name: "Contact", path: "/Contact" },
-    { name: "Privacy Policy", path: "/Contact" }
+    { name: "Contact", path: "/contact" },
+    { name: "Privacy Policy", path: "/contact" }
   ];
 
   const socialLinks = [

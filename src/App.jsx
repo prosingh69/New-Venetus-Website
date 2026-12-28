@@ -1,5 +1,5 @@
 import React from 'react'
-import { createBrowserRouter, RouterProvider } from 'react-router-dom'
+import { createBrowserRouter, Navigate, RouterProvider } from 'react-router-dom'
 import AppLayout from './Components/Layout/AppLayout'
 import Home from './Pages/Home'
 import About from './Pages/About'
@@ -23,67 +23,88 @@ const App = () => {
         },
         {
           path:'/about',
+          caseSensitive: true,
           element:<About/>
         },
         {
           path:'/About',
-          element:<About/>
+          caseSensitive: true,
+          element:<Navigate to="/about" replace />
         },
         {
           path:'/services',
+          caseSensitive: true,
           element:<Service/>
         },
         {
           path:'/Services',
-          element:<Service/>
+          caseSensitive: true,
+          element:<Navigate to="/services" replace />
         },
         {
           path:'/portfolio',
+          caseSensitive: true,
           element:<Portfolio/>
         },
         {
           path:'/Portfolio',
-          element:<Portfolio/>
+          caseSensitive: true,
+          element:<Navigate to="/portfolio" replace />
         },
         {
           path:'/videos',
+          caseSensitive: true,
           element:<Videos/>
         },
         {
           path:'/Videos',
-          element:<Videos/>
+          caseSensitive: true,
+          element:<Navigate to="/videos" replace />
         },
         {
           path:'/video',
-          element:<Videos/>
+          caseSensitive: true,
+          element:<Navigate to="/videos" replace />
         },
         {
           path:'/Video',
-          element:<Videos/>
+          caseSensitive: true,
+          element:<Navigate to="/videos" replace />
         },
         {
           path:"/process",
+          caseSensitive: true,
           element:<Process/>
         },
         {
           path:"/Process",
-          element:<Process/>
+          caseSensitive: true,
+          element:<Navigate to="/process" replace />
         },
         {
           path:"/contact",
+          caseSensitive: true,
           element:<Contact/>
         },
         {
           path:"/Contact",
-          element:<Contact/>
+          caseSensitive: true,
+          element:<Navigate to="/contact" replace />
         },
         {
           path:"/testimonial",
+          caseSensitive: true,
           element:<ClientTestimonial/>
         },
         {
+          path:"/Testimonial",
+          caseSensitive: true,
+          element:<Navigate to="/testimonial" replace />
+        },
+        {
           path:"/Testinomial",
-          element:<ClientTestimonial/>
+          caseSensitive: true,
+          element:<Navigate to="/testimonial" replace />
         },
         // Location Landing Page Routes (Matches KariGhars architecture)
         {
@@ -112,7 +133,11 @@ const App = () => {
         },
         {
           path: "/interior-designers-sarjapura",
-          element: <LocationHome />
+          element: <Navigate to="/interior-designers-in-sarjapur" replace />
+        },
+        {
+          path: "/interior-designers-in-sarjapura",
+          element: <Navigate to="/interior-designers-in-sarjapur" replace />
         },
         {
           path: "/interior-designers-in-sarjapur",

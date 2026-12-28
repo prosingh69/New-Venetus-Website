@@ -152,7 +152,7 @@ const Testimonial = ({ showButton = true, locationName = 'Bangalore' }) => {
                         transition={{ duration: 0.5, delay: 0.7 }}
                     >
                         <NavLink
-                            to="/Testinomial"
+                            to="/testimonial"
                             className='border-2 border-primary text-primary hover:bg-primary hover:text-neutral-950 text-sm sm:text-base px-5 py-2.5 rounded-lg font-bold cursor-pointer active:scale-[0.97] transition shadow-md'
                         >
                             Read All Testimonials

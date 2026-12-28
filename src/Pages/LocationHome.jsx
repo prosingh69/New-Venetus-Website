@@ -1,6 +1,7 @@
 import React from 'react';
-import { useLocation, useParams } from 'react-router-dom';
+import { NavLink, useLocation, useParams } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
+import { MapPin } from 'lucide-react';
 import LocationHero from '../Components/Hero/LocationHero';
 import OurDesignService from '../Components/OurDesignService/OurDesignService';
 import InteriorsByProperty from '../Components/InteriorsByProperty/InteriorsByProperty';
@@ -131,19 +132,28 @@ const LocationHome = () => {
     ]
   };
 
+  // Canonical service areas list for internal cross-linking (excludes the 'sarjapura' alias)
+  const otherAreas = Object.entries(locationsData)
+    .filter(([areaSlug]) => areaSlug !== 'sarjapura' && areaSlug !== canonicalSlug);
+
   return (
     <>
       <Helmet prioritizeSeoTags>
         <title>{locConfig.title}</title>
         <meta name="description" content={locConfig.desc} />
+        <meta name="robots" content="index, follow" />
         <meta
           name="keywords"
           content={`interior designers in ${locConfig.name}, interior design ${locConfig.name}, home decor ${locConfig.name}, modular kitchen ${locConfig.name}, Venetus Interior`}
         />
         <link rel="canonical" href={canonicalUrl} />
+        <meta property="og:type" content="website" />
         <meta property="og:title" content={locConfig.title} />
         <meta property="og:description" content={locConfig.desc} />
         <meta property="og:url" content={canonicalUrl} />
+        <meta property="og:image" content={`https://www.venetusinterior.in${locConfig.image || '/og-public.jpg'}`} />
+        <meta property="twitter:title" content={locConfig.title} />
+        <meta property="twitter:description" content={locConfig.desc} />
         <script type="application/ld+json">
           {JSON.stringify(localBusinessSchema)}
         </script>
@@ -182,6 +192,37 @@ const LocationHome = () => {
 
         {/* FAQ tailored for location */}
         <HomeFAQ locationName={locConfig.name} />
+
+        {/* Hyper-Local Service Area Cross-Links for Crawlability & Discovery */}
+        <section className="w-full bg-[#111114] py-12 sm:py-16 border-t border-white/10">
+          <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-12 lg:px-14">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+              <div>
+                <p className="font-body text-xs font-semibold uppercase tracking-[0.2em] text-[#E9C27A] mb-2">
+                  Bangalore Service Network
+                </p>
+                <h2 className="font-heading text-2xl sm:text-3xl font-medium text-white">
+                  Interior Designers Across Nearby Bangalore Localities
+                </h2>
+              </div>
+              <p className="font-body text-xs sm:text-sm text-white/60 max-w-md">
+                Serving {locConfig.name} ({locConfig.apartments?.slice(0, 2).join(', ')}) and premier residential communities across Bangalore.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2.5">
+              {otherAreas.map(([areaSlug, area]) => (
+                <NavLink
+                  key={areaSlug}
+                  to={`/interior-designers-in-${areaSlug}`}
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/[0.04] hover:bg-primary/15 border border-white/10 hover:border-primary/40 text-xs sm:text-sm text-white/80 hover:text-[#E9C27A] transition-colors font-body"
+                >
+                  <MapPin className="w-3.5 h-3.5 text-[#E9C27A] shrink-0" />
+                  <span>Interior Designers in {area.name}</span>
+                </NavLink>
+              ))}
+            </div>
+          </div>
+        </section>
 
         {/* Final CTA */}
         <LastCTA />
